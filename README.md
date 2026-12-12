@@ -1,6 +1,6 @@
 <div align="center">
 
-# GEMINI 4 NEON SENTIMENT ANALYSIS
+# ******GEMINI 4 NEON SENTIMENT ANALYSIS******
 
 **Analisis sentimen tweet berbahasa Inggris tentang Gemini 4 Neon, dari *scraping* di X hingga perbandingan 13 model *Machine Learning*, *Deep Learning*, *Transformer*, dan *Ensemble*.**
 

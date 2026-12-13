@@ -144,8 +144,8 @@ Urutan berdasarkan *F1-macro* pada data test.
 ### 1. Notebook analisis
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/Lightzss/Gemini-4-Neon-Sentiment-Analysis.git
+cd Gemini-4-Neon-Sentiment-Analysis
 
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate

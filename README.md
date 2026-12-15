@@ -190,8 +190,6 @@ jupyter notebook twitter.ipynb
 
 ```text
 .
-├── Assets/
-│   └── logo.png
 ├── notebook/
 │   ├── Gemini_Neon_Sentiment_Analysis.ipynb
 │   ├── neon_preprocessing.py
